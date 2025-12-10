@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+
+# Virtual environments
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Database
+workload_system.db
+
+# Logs
+*.log
